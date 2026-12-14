@@ -1,0 +1,5 @@
+{
+  "name": "katoq",
+  "version": "0.1.0",
+  "description": "Ns prefix checks for XML documents (typescript, single file, no dependencies)"
+}
